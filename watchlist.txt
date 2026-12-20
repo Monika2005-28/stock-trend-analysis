@@ -1,0 +1,8 @@
+# One Yahoo Finance ticker per line
+RELIANCE.NS
+TCS.NS
+INFY.NS
+HDFCBANK.NS
+^NSEI
+AAPL
+MSFT
