@@ -1,6 +1,6 @@
 # 📈 Market Insights
 
-_Auto-generated on 2026-12-20 09:27 UTC from Yahoo Finance. Educational only — not financial advice._
+_Auto-generated on 2026-12-21 20:24 UTC from Yahoo Finance. Educational only — not financial advice._
 
 | Ticker | Close | 1M Return | RSI | Signal |
 |---|---|---|---|---|
@@ -9,8 +9,8 @@ _Auto-generated on 2026-12-20 09:27 UTC from Yahoo Finance. Educational only —
 | INFY.NS | 1098.90 | -0.9% | 40 | Neutral |
 | HDFCBANK.NS | 876.45 | +8.5% | 66 | Neutral |
 | ^NSEI | 25728.55 | +2.0% | 57 | Neutral |
-| AAPL | 337.76 | -4.2% | 45 | Neutral |
-| MSFT | 452.15 | -10.9% | 43 | Neutral |
+| AAPL | 341.30 | -2.3% | 49 | Neutral |
+| MSFT | 459.40 | -7.8% | 46 | Neutral |
 
 ## Details
 
@@ -78,27 +78,25 @@ _Auto-generated on 2026-12-20 09:27 UTC from Yahoo Finance. Educational only —
 - 🕳️ Max drawdown in the period: **-15.6%**; currently **-2.3%** from peak.
 
 ### AAPL
-- 📉 Price is **below** the 50-day SMA (345.37) → short/medium-term **downtrend**.
+- 📉 Price is **below** the 50-day SMA (345.47) → short/medium-term **downtrend**.
 - 🟢 50-day SMA is above the 200-day SMA (**golden-cross** regime) → long-term bullish bias.
-- ⚖️ RSI is **45.4** → neutral momentum.
+- ⚖️ RSI is **48.8** → neutral momentum.
 - 🐻 MACD is **below** its signal line → bearish momentum.
-- 🗓️ 1 week return: **-0.26%**
-- 🗓️ 1 month return: **-4.17%**
-- 🗓️ 3 months return: **-0.28%**
-- 📍 Trading at **82%** of the selected-period range (low 245.84 / high 358.54).
-- 🎢 20-day annualised volatility is **23.0%** (moderate).
-- 🕳️ Max drawdown in the period: **-12.7%**; currently **-5.8%** from peak.
-- 🔊 Latest volume is **3.0×** the 20-day average → strong participation.
+- 🗓️ 1 week return: **+2.59%**
+- 🗓️ 1 month return: **-2.27%**
+- 🗓️ 3 months return: **+0.53%**
+- 📍 Trading at **85%** of the selected-period range (low 245.84 / high 358.54).
+- 🎢 20-day annualised volatility is **22.4%** (moderate).
+- 🕳️ Max drawdown in the period: **-12.7%**; currently **-4.8%** from peak.
 
 ### MSFT
-- 📉 Price is **below** the 50-day SMA (501.24) → short/medium-term **downtrend**.
+- 📉 Price is **below** the 50-day SMA (499.75) → short/medium-term **downtrend**.
 - 🟢 50-day SMA is above the 200-day SMA (**golden-cross** regime) → long-term bullish bias.
-- ⚖️ RSI is **43.2** → neutral momentum.
-- 🐻 MACD is **below** its signal line → bearish momentum.
-- 🗓️ 1 week return: **+2.78%**
-- 🗓️ 1 month return: **-10.87%**
-- 🗓️ 3 months return: **-9.69%**
-- 📍 Trading at **50%** of the selected-period range (low 351.49 / high 554.73).
-- 🎢 20-day annualised volatility is **39.1%** (moderate).
-- 🕳️ Max drawdown in the period: **-27.4%**; currently **-18.5%** from peak.
-- 🔊 Latest volume is **2.1×** the 20-day average → strong participation.
+- ⚖️ RSI is **46.4** → neutral momentum.
+- 🚀 MACD is **above** its signal line → bullish momentum.
+- 🗓️ 1 week return: **+7.29%**
+- 🗓️ 1 month return: **-7.81%**
+- 🗓️ 3 months return: **-7.57%**
+- 📍 Trading at **53%** of the selected-period range (low 351.49 / high 554.73).
+- 🎢 20-day annualised volatility is **38.7%** (moderate).
+- 🕳️ Max drawdown in the period: **-27.4%**; currently **-17.2%** from peak.
