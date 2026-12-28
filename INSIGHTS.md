@@ -1,6 +1,6 @@
 # 📈 Market Insights
 
-_Auto-generated on 2026-12-25 17:54 UTC from Yahoo Finance. Educational only — not financial advice._
+_Auto-generated on 2026-12-28 21:39 UTC from Yahoo Finance. Educational only — not financial advice._
 
 | Ticker | Close | 1M Return | RSI | Signal |
 |---|---|---|---|---|
@@ -9,8 +9,8 @@ _Auto-generated on 2026-12-25 17:54 UTC from Yahoo Finance. Educational only —
 | INFY.NS | 1083.50 | -4.1% | 39 | Neutral |
 | HDFCBANK.NS | 859.80 | +1.6% | 56 | Neutral |
 | ^NSEI | 25280.40 | -2.1% | 46 | Neutral |
-| AAPL | 345.67 | -2.4% | 53 | Bullish |
-| MSFT | 466.63 | -5.9% | 50 | Neutral |
+| AAPL | 343.76 | -3.3% | 51 | Neutral |
+| MSFT | 463.73 | -5.3% | 48 | Neutral |
 
 ## Details
 
@@ -34,9 +34,9 @@ _Auto-generated on 2026-12-25 17:54 UTC from Yahoo Finance. Educational only —
 - 🗓️ 1 week return: **-0.81%**
 - 🗓️ 1 month return: **-1.68%**
 - 🗓️ 3 months return: **+18.20%**
-- 📍 Trading at **42%** of the selected-period range (low 1961.36 / high 3181.68).
+- 📍 Trading at **43%** of the selected-period range (low 1961.36 / high 3159.25).
 - 🎢 20-day annualised volatility is **31.2%** (moderate).
-- 🕳️ Max drawdown in the period: **-38.4%**; currently **-22.2%** from peak.
+- 🕳️ Max drawdown in the period: **-37.9%**; currently **-21.7%** from peak.
 
 ### INFY.NS
 - 📉 Price is **below** the 50-day SMA (1141.12) → short/medium-term **downtrend**.
@@ -78,25 +78,25 @@ _Auto-generated on 2026-12-25 17:54 UTC from Yahoo Finance. Educational only —
 - 🕳️ Max drawdown in the period: **-15.6%**; currently **-4.0%** from peak.
 
 ### AAPL
-- 📈 Price is **above** the 50-day SMA (345.58) → short/medium-term **uptrend**.
+- 📉 Price is **below** the 50-day SMA (345.62) → short/medium-term **downtrend**.
 - 🟢 50-day SMA is above the 200-day SMA (**golden-cross** regime) → long-term bullish bias.
-- ⚖️ RSI is **53.1** → neutral momentum.
+- ⚖️ RSI is **51.0** → neutral momentum.
 - 🚀 MACD is **above** its signal line → bullish momentum.
-- 🗓️ 1 week return: **+5.15%**
-- 🗓️ 1 month return: **-2.37%**
-- 🗓️ 3 months return: **+1.43%**
-- 📍 Trading at **89%** of the selected-period range (low 245.84 / high 358.54).
-- 🎢 20-day annualised volatility is **21.0%** (moderate).
-- 🕳️ Max drawdown in the period: **-12.7%**; currently **-3.6%** from peak.
+- 🗓️ 1 week return: **+1.78%**
+- 🗓️ 1 month return: **-3.32%**
+- 🗓️ 3 months return: **+1.66%**
+- 📍 Trading at **87%** of the selected-period range (low 245.84 / high 358.54).
+- 🎢 20-day annualised volatility is **20.7%** (moderate).
+- 🕳️ Max drawdown in the period: **-12.7%**; currently **-4.1%** from peak.
 
 ### MSFT
-- 📉 Price is **below** the 50-day SMA (495.15) → short/medium-term **downtrend**.
+- 📉 Price is **below** the 50-day SMA (493.65) → short/medium-term **downtrend**.
 - 🟢 50-day SMA is above the 200-day SMA (**golden-cross** regime) → long-term bullish bias.
-- ⚖️ RSI is **49.8** → neutral momentum.
+- ⚖️ RSI is **48.5** → neutral momentum.
 - 🚀 MACD is **above** its signal line → bullish momentum.
-- 🗓️ 1 week return: **+6.25%**
-- 🗓️ 1 month return: **-5.95%**
-- 🗓️ 3 months return: **-9.42%**
-- 📍 Trading at **57%** of the selected-period range (low 351.49 / high 554.73).
-- 🎢 20-day annualised volatility is **38.2%** (moderate).
-- 🕳️ Max drawdown in the period: **-27.3%**; currently **-15.9%** from peak.
+- 🗓️ 1 week return: **+2.56%**
+- 🗓️ 1 month return: **-5.35%**
+- 🗓️ 3 months return: **-8.76%**
+- 📍 Trading at **55%** of the selected-period range (low 351.49 / high 554.73).
+- 🎢 20-day annualised volatility is **38.1%** (moderate).
+- 🕳️ Max drawdown in the period: **-27.3%**; currently **-16.4%** from peak.
